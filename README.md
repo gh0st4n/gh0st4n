@@ -21,8 +21,8 @@
 
 ### 🔗 Connection
 - <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/3d0627de-9dc2-4df4-b556-c0ad0ca08217"/> [Gitlab](https://gitlab.com/gh0st4n)
-- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4ca28c4e-4b97-4858-8d3d-3670a6b7d196"/> [Github](https://github.com/t4n-labs)
-- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/3d0627de-9dc2-4df4-b556-c0ad0ca08217"/> [Gitlab](https://gitlab.com/t4n-labs)
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/4ca28c4e-4b97-4858-8d3d-3670a6b7d196"/> [Github T4n-Labs](https://github.com/t4n-labs)
+- <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/3d0627de-9dc2-4df4-b556-c0ad0ca08217"/> [Gitlab T4n-Labs](https://gitlab.com/t4n-labs)
 
 ### 🤝 Support Me & Other
 <p align="center">
